@@ -1,0 +1,16 @@
+# Python cache and local runtime artifacts
+__pycache__/
+*.py[cod]
+
+# Word temporary lock files
+~$*.docx
+~$*.doc
+
+# Generated formatted documents and reports
+**/*_formatted.docx
+**/*_formatted_recheck.docx
+**/_reports/
+
+# Common editor/system files
+.DS_Store
+Thumbs.db
